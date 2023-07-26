@@ -10,6 +10,8 @@ Changes and quality-of-life features for various items.
 
 Changes and quality-of-life features for various blocks.
 
+- More Preferred-Tool Blocks
+- Recipe Changes
 - Anvil Repairing
 - Feather Falling Negates Farmland Trampling
 - More Bone Meal-Interactable Plants
@@ -17,6 +19,7 @@ Changes and quality-of-life features for various blocks.
 - Harder-To-Mine Budding Amethyst
 - Sniffer Egg Hatch Preventing
 - Flower Picking
+- Climbable Chains
 
 ## Entity-Related Changes
 
