@@ -1,3 +1,5 @@
+![Prismarine Brick Walls and Dark Prismarine Walls](https://i.imgur.com/YBFMHtB.png)
+
 ## Information
 
 - Prismarine Brick Walls and Dark Prismarine Walls have been added to complete the Prismarine block sets.
