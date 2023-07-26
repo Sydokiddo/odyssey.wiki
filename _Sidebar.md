@@ -7,4 +7,4 @@
 
 * [Blocks](https://github.com/Sydokiddo/odyssey/wiki/Blocks)
 * [Items](https://github.com/Sydokiddo/odyssey/wiki/Items)
-* [Quality of Life Features](https://github.com/Sydokiddo/odyssey/wiki/QOL-Features)
+* [Quality of Life Features](https://github.com/Sydokiddo/odyssey/wiki/Quality‐Of‐Life-Features)
