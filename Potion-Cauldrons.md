@@ -14,3 +14,7 @@ Potion Cauldrons are obtained by inserting any type of normal potion into a Caul
 
 - Tipping arrows in a Potion Cauldron is not currently possible but is a planned feature!
 
+## Trivia
+
+Most of the Potion Cauldron code was contributed by [Dopadream](https://github.com/dopadream)!
+
