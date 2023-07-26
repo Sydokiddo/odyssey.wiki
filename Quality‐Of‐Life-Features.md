@@ -31,6 +31,6 @@ Changes and quality-of-life features for various entities and mobs.
 - [Armor Stands with Arms](https://github.com/Sydokiddo/odyssey/wiki/Armor-Stands-with-Arms)
 - Vexes Die Alongside Evokers
 - Slime and Magma Cube Converting
-- Item Frame Waxing and Shearing
+- [Item Frame Waxing and Shearing](https://github.com/Sydokiddo/odyssey/wiki/Item-Frame-Waxing-and-Shearing)
 - Hidden Fire Overlay with Fire Resistance
 - Improved Mount HUD
