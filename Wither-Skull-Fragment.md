@@ -1,3 +1,5 @@
+![Wither Skull Fragment](https://i.imgur.com/RlXNcL0.png)
+
 ## Obtaining
 
 - Wither Skeletons will have an uncommon chance to drop a Wither Skull Fragment when killed by a player. 
