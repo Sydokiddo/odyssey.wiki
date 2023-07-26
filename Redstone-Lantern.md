@@ -2,7 +2,7 @@
 
 ## Obtaining
 
-- Redstone Lanterns can be obtained by crafting together 8 Iron Nuggets and a Redstone Torch.
+Redstone Lanterns can be obtained by crafting together 8 Iron Nuggets and a Redstone Torch.
 
 ![Redstone Lantern Recipe](https://i.imgur.com/jjRNXZr.png)
 
