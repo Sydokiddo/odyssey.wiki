@@ -28,7 +28,7 @@ Changes and quality-of-life features for various entities and mobs.
 - Saddle Removing from Pigs and Striders
 - Rabbit Changes
 - Renewable Elder Guardians
-- Armor Stands with Arms
+- [Armor Stands with Arms](https://github.com/Sydokiddo/odyssey/wiki/Armor-Stands-with-Arms)
 - Vexes Die Alongside Evokers
 - Slime and Magma Cube Converting
 - Item Frame Waxing and Shearing
