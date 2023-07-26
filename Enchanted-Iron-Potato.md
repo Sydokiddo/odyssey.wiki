@@ -1,3 +1,5 @@
+![Enchanted Iron Potato](https://i.imgur.com/ScTwP24.png)
+
 ## Obtaining
 
 Enchanted Iron Potatoes are a rarer, uncraftable variant of [Iron Potatoes](https://github.com/Sydokiddo/odyssey/wiki/Iron-Potato) that are only obtainable through various loot chests.
