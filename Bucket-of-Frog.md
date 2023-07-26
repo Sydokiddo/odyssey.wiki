@@ -10,4 +10,4 @@
 
 ## Trivia
 
-- Buckets of Frog were added to make the creation of Froglight farms easier without having to bring a Frog to the Nether!
+- Buckets of Frog were added to make the creation of Froglight farms easier without having to bring a Frog to the Nether by a lead!
