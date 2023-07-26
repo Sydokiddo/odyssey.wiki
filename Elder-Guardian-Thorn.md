@@ -17,3 +17,7 @@ Elder Guardian Thorns are used in these recipes:
 - Potion of Haste (Brewed by inverting a Potion of Mining Fatigue with a Fermented Spider Eye)
 
 ![Haste Potion Recipe](https://i.imgur.com/gNbc1WJ.png)
+
+## Trivia
+
+- Elder Guardian Thorns were added as a solution to have an alternative way of obtaining Tridents that didn't involve Drowned spawning and a way that was a bit clearer to the player!
