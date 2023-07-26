@@ -6,8 +6,8 @@
 
 ## Usage
 
-- Wither Skull Fragments are used to craft Wither Skeleton Skulls.
+Wither Skull Fragments are used to craft Wither Skeleton Skulls.
 
 ## Trivia
 
-- Wither Skull Fragments were added as a way to make Wither Skeleton Skull obtaining a bit less grindy and tedious.
+Wither Skull Fragments were added as a way to make Wither Skeleton Skull obtaining a bit less grindy and tedious.
