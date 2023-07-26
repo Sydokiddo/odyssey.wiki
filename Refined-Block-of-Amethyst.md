@@ -1,6 +1,6 @@
 ## Obtaining
 
-Refined Blocks of Amethyst can be obtained by crafting together 9 Amethyst Shards in a Crafting Table.
+- Refined Blocks of Amethyst can be obtained by crafting together 9 Amethyst Shards in a Crafting Table.
 
 ## Usage
 
