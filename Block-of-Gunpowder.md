@@ -4,6 +4,8 @@
 
 - Blocks of Gunpowder can be obtained by crafting together 9 Gunpowder in a Crafting Table.
 
+![Block of Gunpowder Recipe](https://i.imgur.com/2x7d1ZD.png)
+
 ## Usage
 
 - Blocks of Gunpowder are mainly used as a way to store Gunpowder in a compact form.
