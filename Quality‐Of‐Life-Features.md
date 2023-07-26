@@ -25,7 +25,7 @@ Changes and quality-of-life features for various blocks.
 
 Changes and quality-of-life features for various entities and mobs.
 
-- Saddle Removing from Pigs and Striders
+- [Saddle Removing from Pigs and Striders](https://github.com/Sydokiddo/odyssey/wiki/Saddle-Removing-from-Pigs-and-Striders)
 - [Rabbit Changes](https://github.com/Sydokiddo/odyssey/wiki/Rabbit-Changes)
 - Renewable Elder Guardians
 - [Armor Stands with Arms](https://github.com/Sydokiddo/odyssey/wiki/Armor-Stands-with-Arms)
