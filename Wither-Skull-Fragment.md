@@ -1,0 +1,9 @@
+## Obtaining
+
+Wither Skeletons will have an uncommon chance to drop a Wither Skull Fragment when killed by a player. 
+
+This replaces their Wither Skeleton Skull drop and is a bit easier to obtain more quickly. Wither Skeletons will still drop Wither Skeleton Skulls when killed by a Charged Creeper.
+
+## Usage
+
+Wither Skull Fragments are used to craft Wither Skeleton Skulls.
