@@ -15,7 +15,7 @@ Changes and quality-of-life features for various blocks.
 - [Anvil Repairing](https://github.com/Sydokiddo/odyssey/wiki/Anvil-Repairing)
 - Feather Falling Negates Farmland Trampling
 - More Bone Meal-Interactable Plants
-- Renewable Deepslate
+- [Renewable Deepslate](https://github.com/Sydokiddo/odyssey/wiki/Renewable-Deepslate)
 - Harder-To-Mine Budding Amethyst
 - Sniffer Egg Hatch Preventing
 - Flower Picking
