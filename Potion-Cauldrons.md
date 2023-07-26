@@ -1,3 +1,5 @@
+![Potion Cauldrons](https://i.imgur.com/YBSKdme.png)
+
 ## Obtaining
 
 - Potion Cauldrons are obtained by inserting any type of normal potion into a Cauldron, not counting splash or lingering potions.
