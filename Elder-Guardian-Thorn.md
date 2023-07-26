@@ -22,4 +22,4 @@ Elder Guardian Thorns are used in these recipes:
 
 ## Trivia
 
-- Elder Guardian Thorns were added as a solution to have an alternative way of obtaining Tridents that didn't involve Drowned spawning and a way that was a bit clearer to the player!
+Elder Guardian Thorns were added as a solution to have an alternative way of obtaining Tridents that didn't involve Drowned spawning and a way that was a bit clearer to the player!
