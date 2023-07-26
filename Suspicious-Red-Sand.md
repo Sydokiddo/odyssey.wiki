@@ -1,3 +1,5 @@
+![Suspicious Red Sand](https://i.imgur.com/9CWDX2L.png)
+
 ## Information
 
 - Suspicious Red Sand is a variant of Suspicious Sand that was added to fill in a consistency gap with Suspicious Sand.
