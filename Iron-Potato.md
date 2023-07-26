@@ -1,3 +1,5 @@
+![Iron Potato](https://i.imgur.com/Hr1nrNV.png)
+
 ## Obtaining
 
 Iron Potatoes are crafted from 1 Potato and 8 Iron Ingots.
