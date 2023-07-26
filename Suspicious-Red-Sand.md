@@ -2,7 +2,7 @@
 
 ## Information
 
-- Suspicious Red Sand is a variant of Suspicious Sand that was added to fill in the consistency gap with Suspicious Sand.
+Suspicious Red Sand is a variant of Suspicious Sand that was added to fill in the consistency gap with Suspicious Sand.
 
 ## Obtaining
 
