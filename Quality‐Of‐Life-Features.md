@@ -16,7 +16,7 @@ Changes and quality-of-life features for various blocks.
 - Feather Falling Negates Farmland Trampling
 - More Bone Meal-Interactable Plants
 - [Renewable Deepslate](https://github.com/Sydokiddo/odyssey/wiki/Renewable-Deepslate)
-- Harder-To-Mine Budding Amethyst
+- [Harder-To-Mine Budding Amethyst](https://github.com/Sydokiddo/odyssey/wiki/Harder‐To‐Mine-Budding-Amethyst)
 - Sniffer Egg Hatch Preventing
 - Flower Picking
 - Climbable Chains
