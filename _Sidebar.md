@@ -5,6 +5,6 @@
 
 ## Mod Features
 
-* [How to Integrate](https://github.com/Sydokiddo/chrysalis/wiki/How-to-Integrate)
-* [Custom Tags](https://github.com/Sydokiddo/chrysalis/wiki/Tags)
-* [Utility Features](https://github.com/Sydokiddo/chrysalis/wiki/Utility-Features)
+* [Blocks](https://github.com/Sydokiddo/chrysalis/wiki/Blocks)
+* [Items](https://github.com/Sydokiddo/chrysalis/wiki/Items)
+* [Quality of Life Features](https://github.com/Sydokiddo/chrysalis/wiki/QOL-Features)
