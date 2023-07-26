@@ -6,5 +6,14 @@ Elder Guardians will drop a single Elder Guardian Thorn when killed by a player.
 
 Elder Guardian Thorns are used in these recipes:
 
-- Trident
-- Potion of Mining Fatigue
+- Trident (Crafted with 3 Elder Guardian Thorns and 2 Prismarine Shards)
+
+![Trident Recipe](https://i.imgur.com/TIh8CrU.png)
+
+- Potion of Mining Fatigue (Brewed with an Awkward Potion and an Elder Guardian Thorn)
+
+![Mining Fatigue Potion Recipe](https://i.imgur.com/M68cBwe.png)
+
+- Potion of Haste (Brewed by inverting a Potion of Mining Fatigue with a Fermented Spider Eye)
+
+![Haste Potion Recipe](https://i.imgur.com/gNbc1WJ.png)
