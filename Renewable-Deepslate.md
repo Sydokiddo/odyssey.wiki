@@ -2,4 +2,4 @@
 
 ## Information
 
-- Cobblestone generators built around or below Y=0 will be replaced with Cobbled Deepslate generators, making Deepslate renewable.
+Cobblestone generators built around or below Y=0 will be replaced with Cobbled Deepslate generators, making Deepslate renewable.
