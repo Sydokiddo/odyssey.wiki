@@ -4,7 +4,7 @@ Changes and quality-of-life features for various items.
 
 - [Stack Size Changes](https://github.com/Sydokiddo/odyssey/wiki/Stack-Size-Changes)
 - [More Item Repair Materials](https://github.com/Sydokiddo/odyssey/wiki/More-Item-Repair-Materials)
-- Silk Touch and Fortune on Shears
+- [Silk Touch and Fortune on Shears](https://github.com/Sydokiddo/odyssey/wiki/Silk-Touch-and-Fortune-on-Shears)
 
 ## Block-Related Changes
 
