@@ -10,4 +10,4 @@
 
 ## Trivia
 
-- Wither Skull Fragments were added as a way to make Wither Skeleton Skull obtaining a bit less grindy and less reliant on RNG.
+- Wither Skull Fragments were added as a way to make Wither Skeleton Skull obtaining a bit less grindy and tedious.
