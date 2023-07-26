@@ -1,3 +1,5 @@
+![Elder Guardian Thorn](https://i.imgur.com/uFPidGF.png)
+
 ## Obtaining
 
 Elder Guardians will drop a single Elder Guardian Thorn when killed by a player.
