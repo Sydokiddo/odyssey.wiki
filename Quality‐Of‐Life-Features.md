@@ -2,7 +2,7 @@
 
 Changes and quality-of-life features for various items.
 
-- Increased Stack Size Changes
+- [Stack Size Changes](https://github.com/Sydokiddo/odyssey/wiki/Stack-Size-Changes)
 - More Repairable Items
 - Silk Touch and Fortune on Shears
 
