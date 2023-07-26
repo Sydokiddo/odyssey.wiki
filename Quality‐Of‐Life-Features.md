@@ -17,7 +17,7 @@ Changes and quality-of-life features for various blocks.
 - More Bone Meal-Interactable Plants
 - [Renewable Deepslate](https://github.com/Sydokiddo/odyssey/wiki/Renewable-Deepslate)
 - [Harder-To-Mine Budding Amethyst](https://github.com/Sydokiddo/odyssey/wiki/Harder‐To‐Mine-Budding-Amethyst)
-- Sniffer Egg Hatch Preventing
+- [Sniffer Egg Hatch Preventing](https://github.com/Sydokiddo/odyssey/wiki/Sniffer-Egg-Hatch-Preventing)
 - Flower Picking
 - Climbable Chains
 
