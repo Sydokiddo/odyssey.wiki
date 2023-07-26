@@ -8,4 +8,8 @@
 
 - Polished Deepslate Buttons are crafted with 1 Polished Deepslate.
 
+![Polished Deepslate Button Recipe](https://i.imgur.com/dK4ba0f.png)
+
 - Polished Deepslate Pressure Plates are crafted with 2 Polished Deepslate.
+
+![Polished Deepslate Pressure Plate Recipe](https://i.imgur.com/PLSXWnh.png)
