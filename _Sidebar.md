@@ -5,6 +5,6 @@
 
 ## Mod Features
 
-* [Blocks](https://github.com/Sydokiddo/chrysalis/wiki/Blocks)
-* [Items](https://github.com/Sydokiddo/chrysalis/wiki/Items)
-* [Quality of Life Features](https://github.com/Sydokiddo/chrysalis/wiki/QOL-Features)
+* [Blocks](https://github.com/Sydokiddo/odyssey/wiki/Blocks)
+* [Items](https://github.com/Sydokiddo/odyssey/wiki/Items)
+* [Quality of Life Features](https://github.com/Sydokiddo/odyssey/wiki/QOL-Features)
