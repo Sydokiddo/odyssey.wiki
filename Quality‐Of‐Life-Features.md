@@ -1,0 +1,33 @@
+## Item-Related Changes
+
+Changes and quality-of-life features for various items.
+
+- Increased Stack Size Changes
+- More Repairable Items
+- Silk Touch and Fortune on Shears
+
+## Block-Related Changes
+
+Changes and quality-of-life features for various blocks.
+
+- Anvil Repairing
+- Feather Falling Negates Farmland Trampling
+- More Bone Meal-Interactable Plants
+- Renewable Deepslate
+- Harder-To-Mine Budding Amethyst
+- Sniffer Egg Hatch Preventing
+- Flower Picking
+
+## Entity-Related Changes
+
+Changes and quality-of-life features for various entities and mobs.
+
+- Saddle Removing from Pigs and Striders
+- Rabbit Changes
+- Renewable Elder Guardians
+- Armor Stands with Arms
+- Vexes Die Alongside Evokers
+- Slime and Magma Cube Converting
+- Item Frame Waxing and Shearing
+- Hidden Fire Overlay with Fire Resistance
+- Improved Mount HUD
