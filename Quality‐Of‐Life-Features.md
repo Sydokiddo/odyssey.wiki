@@ -13,7 +13,7 @@ Changes and quality-of-life features for various blocks.
 - [More Preferred-Tool Blocks](https://github.com/Sydokiddo/odyssey/wiki/More-Preferred‐Tool-Blocks)
 - Recipe Changes
 - [Anvil Repairing](https://github.com/Sydokiddo/odyssey/wiki/Anvil-Repairing)
-- Feather Falling Negates Farmland Trampling
+- [Feather Falling Prevents Farmland Trampling](https://github.com/Sydokiddo/odyssey/wiki/Feather-Falling-Prevents-Farmland-Trampling)
 - More Bone Meal-Interactable Plants
 - [Renewable Deepslate](https://github.com/Sydokiddo/odyssey/wiki/Renewable-Deepslate)
 - [Harder-To-Mine Budding Amethyst](https://github.com/Sydokiddo/odyssey/wiki/Harder‐To‐Mine-Budding-Amethyst)
