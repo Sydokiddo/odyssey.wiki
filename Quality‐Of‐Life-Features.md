@@ -10,7 +10,7 @@ Changes and quality-of-life features for various items.
 
 Changes and quality-of-life features for various blocks.
 
-- More Preferred-Tool Blocks
+- [More Preferred-Tool Blocks](https://github.com/Sydokiddo/odyssey/wiki/More-Preferred‐Tool-Blocks)
 - Recipe Changes
 - Anvil Repairing
 - Feather Falling Negates Farmland Trampling
