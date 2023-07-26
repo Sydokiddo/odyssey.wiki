@@ -1,6 +1,6 @@
 ## Information
 
-Prismarine Brick Walls and Dark Prismarine Walls have been added to complete the Prismarine block sets.
+- Prismarine Brick Walls and Dark Prismarine Walls have been added to complete the Prismarine block sets.
 
 ## Obtaining
 
