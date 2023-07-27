@@ -12,7 +12,9 @@ Potion Cauldrons are obtained by inserting any type of normal potion into a Caul
 
 - Attempting to put a different potion type or any other fluid in a filled Potion Cauldron will cause a fizzing sound and will empty the cauldron.
 
-- Tipping arrows in a Potion Cauldron is not currently possible but is a planned feature!
+- Arrows can be tipped using Potion Cauldrons, emptying it by 1 level and converting the Arrows into Tipped Arrows of the given potion type. Up to a stack can be tipped at a time.
+
+- Dipping a Potato in a Potion Cauldron filled with a poison potion will convert it into a Poisonous Potato. A silly feature I thought was funny!
 
 ## Trivia
 
