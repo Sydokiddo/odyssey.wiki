@@ -1,4 +1,4 @@
-![github_icon](https://i.imgur.com/sjZP7yz.png)
+![odyssey_icon](https://i.imgur.com/WfM3xZ1.png)
 
 ## **About Odyssey**
 
