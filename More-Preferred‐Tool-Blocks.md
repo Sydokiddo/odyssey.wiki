@@ -15,11 +15,11 @@ Pickaxes:
 - Beacons
 - Turtle Eggs
 - Sniffer Eggs
-- Levers
 
 Axes:
 
 - All Beds
+- Levers
 
 Hoes:
 
