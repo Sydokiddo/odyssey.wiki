@@ -5,8 +5,7 @@ These blocks are used for storing various materials or just as general building 
 - [Block of Gunpowder](https://github.com/Sydokiddo/odyssey/wiki/Block-of-Gunpowder)
 - [Refined Block of Amethyst](https://github.com/Sydokiddo/odyssey/wiki/Refined-Block-of-Amethyst)
 - [Prismarine Brick Wall + Dark Prismarine Wall](https://github.com/Sydokiddo/odyssey/wiki/More-Prismarine-Variants)
-- [Potted Small Dripleaf](https://github.com/Sydokiddo/odyssey/wiki/Potted-Small-Dripleaf)
-- [Potted Spore Blossom](https://github.com/Sydokiddo/odyssey/wiki/Potted-Spore-Blossom)
+- [More Potted Plants](https://github.com/Sydokiddo/odyssey/wiki/More-Potted-Plants)
 
 ## Redstone Blocks
 
