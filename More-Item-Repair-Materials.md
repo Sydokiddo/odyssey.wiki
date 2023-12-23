@@ -5,5 +5,6 @@
 Various items with durability now have proper repair materials!
 
 - Tridents: Prismarine Shards
-- Shears: Iron Ingots
+- Shears and Flint and Steel: Iron Ingots
 - Brushes: Feathers
+- Fishing Rods, Bows, and Crossbows: String
