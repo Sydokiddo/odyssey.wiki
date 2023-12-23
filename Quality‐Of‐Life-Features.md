@@ -20,6 +20,7 @@ Changes and quality-of-life features for various blocks.
 - [Sniffer Egg Hatch Preventing](https://github.com/Sydokiddo/odyssey/wiki/Sniffer-Egg-Hatch-Preventing)
 - [Flower Picking](https://github.com/Sydokiddo/odyssey/wiki/Flower-Picking)
 - Climbable Chains
+- More Waterloggable Blocks
 
 ## Entity-Related Changes
 
