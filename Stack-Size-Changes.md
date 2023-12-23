@@ -10,4 +10,3 @@ Various items have had their stack sizes adjusted, with all of these being fully
 - Banners: 16 -> 64
 - Banner Patterns: 1 -> 64
 - Armor Stands: 16 -> 64
-- Decorated Pots: 1 -> 64
